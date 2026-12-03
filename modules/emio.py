@@ -61,9 +61,6 @@ def createScene(rootnode,
     # Add inverse components
     emio.addInverseComponentAndGUI(effectorTarget.getMechanicalState().position.linkpath, barycentric=True, withGUI=False)
 
-    TCP = modelling.addChild("TCP")
-    TCP.addObject("MechanicalObject", template="Rigid3", position=emio.effector.EffectorCoord.barycenter.linkpath)
-
     # Our position controller that communicate with the tictactoe game
     emio.CenterPart.TipEffector.EffectorCoord.maxSpeed.value = 100
     emio.CenterPart.Effector.Distance.PositionEffector.maxSpeed.value = 100
