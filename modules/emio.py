@@ -14,7 +14,7 @@ def createScene(rootnode,
 
     settings, modelling, simulation = addHeader(rootnode, inverse=True)
     addSolvers(simulation, rayleighStiffness=0.1)
-    rootnode.ConstraintSolver.epsilon.value = 0.1
+    rootnode.ConstraintSolver.energyWeight.value = 0.1
 
     cameraPosition = [500, -180, 500]
     rootnode.addObject("LightManager")
