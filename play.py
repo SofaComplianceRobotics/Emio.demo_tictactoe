@@ -10,7 +10,7 @@ logger = getLogger()
 logger.info(f"Logger has been initialized with level: {logging.getLevelName(logger.level)}")
 
 
-GAMETEXT = ("""
+GAMETEXT = r"""
   _______ _        _______           _______         
  |__   __(_)      |__   __|         |__   __|        
     | |   _  ___     | | __ _  ___     | | ___   ___ 
@@ -27,7 +27,7 @@ GAMETEXT = ("""
                /\_/\              /^ ^\ 
               ( o.o )            / 0 0 \ 
                > ^ <             V\ Y /V
-        """)
+        """
 
 
 def createPhotoDirectory():
